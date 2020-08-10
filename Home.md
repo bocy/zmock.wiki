@@ -16,7 +16,7 @@
 `data.dir=/data/zmock`
 
 ## 基本使用指导
-1. 接口按规则返回不同报文
-2. 接口根据请求内容返回
-3. 接口根据请求URL内容返回
-4. 内置变量示例
+1. [接口根据规则返回不同报文](https://github.com/bocy/zmock/wiki/%E6%8E%A5%E5%8F%A3%E6%8C%89%E6%8C%87%E5%AE%9A%E8%A7%84%E5%88%99%E8%BF%94%E5%9B%9E)
+2. 接口根据请求内容返回https://github.com/bocy/zmock/wiki/%E6%A0%B9%E6%8D%AE%E8%AF%B7%E6%B1%82%E8%BF%94%E5%9B%9E%E5%8A%A8%E6%80%81%E6%95%B0%E6%8D%AE
+3. 内置变量与使用https://github.com/bocy/zmock/wiki/%E8%84%9A%E6%9C%AC%E5%86%85%E7%BD%AE%E5%8F%98%E9%87%8F%E4%B8%8E%E6%96%B9%E6%B3%95
+
